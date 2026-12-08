@@ -1,0 +1,55 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const frontmatter = {
+  title: '邻家有喜',
+  date: "2026-12-08",
+  tags: ["宁波", "风俗", "随笔"],
+  excerpt: '礼大概就是这样吧：仪式背后的道理或许会随时代淡去，但总有人愿意在那一天，捧着吉祥的物件，走一段不能回头的路。',
+  cover: "/20261208-lin-jia-you-xi-cover.jpg"
+};
+---
+
+<Layout
+  title='邻家有喜 · 岁晚闲书'
+  description='礼大概就是这样吧：仪式背后的道理或许会随时代淡去，但总有人愿意在那一天，捧着吉祥的物件，走一段不能回头的路。'
+  image={frontmatter.cover}
+  type="article"
+  publishedTime="2026-12-08T00:00:00+08:00"
+>
+  <article class="post-full">
+    <a href="/life" class="post-back">← 返回岁晚闲书</a>
+    <h1 class="post-full-title">邻家有喜</h1>
+    <div class="post-full-meta">2026-12-08 · 宁波 / 风俗 / 随笔</div>
+    <img src={frontmatter.cover} alt={frontmatter.title} class="post-full-cover" loading="lazy" decoding="async" />
+    <div class="post-full-content">
+      <p>十二月六日，农历十月十八，是阿密儿子举办婚礼的日子。早上出门时，天热得不像话，十二月的宁波，我只穿了一件短袖，在奉化一幢楼下站着，手里托着一只铜制的圆家伙。</p>
+      <p>它圆圆的，有提梁，一只手就能托住。我记得小时候家里也有一个，里面放炭，点着了，两只手拢上去，一整个冬天都靠它取暖。眼前这只铜手炉里装的不是炭，而是一颗红色的灯珠，暖不了手，只是亮着，像极了红色的炭火。</p>
+      <p>我的任务就是把这个吉祥物从新娘娘家护送到婆家，宁波人把它叫“火囱”。至于婚礼上为什么非要捧它，现在很少有人能完整说清楚，也许是讨个吉利吧。</p>
+      <p>老底子的规矩我多少知道一点：出门前一天要用它熏一熏礼服，当天捧进新房，意思是新媳妇给夫家带一份财运，像火一样旺，香火也接着传下去。</p>
+      <p>我就这么捧着它，从楼上捧到楼下，从一个门出来，捧进了另一个门。</p>
+      <p>新郎的父亲是我的同事，也是邻居。因为我能听懂宁波话，订婚时我算当过一回媒人，这回接亲，男方长辈这个角色就派给了我。</p>
+      <p>我第一次坐在婚车车队的头车里。按宁波的规矩，这一天的路不许走回头路：去的时候走高架，回来走高速。虽然绕得远，但一直在往前走。</p>
+      <p>晚上是男方的主场。仪式不长，但一点也不敷衍。新郎的父亲上台说，从今天起我们多了一个女儿，婚姻里不只有浪漫，还有责任和担当。婚礼上自然碰到了很多老同事，一桌人聊着聊着就感慨起来，今年正好是新郎毕业二十年，在座的很多老师都教过他。</p>
+
+      <figure class="post-inline-fig">
+        <img src="/20261208-lin-jia-you-xi-xibao.jpg" alt="婚礼上的喜糖与红包" loading="lazy" decoding="async" />
+        <figcaption>桌上摊着的，都是这一天的红</figcaption>
+      </figure>
+
+      <p>松果也跟我们一起来参加婚礼。来之前我教她，见了新娘子要说“新娘子真漂亮”。她接得很快，说那新娘子就会不会夸我“松果好可爱呀”。我说对，大喜的日子就要互夸。到了席上，她东张西望看了半天，问了一句：“怎么有那么多爷爷奶奶啊？”一桌子人都笑了。这句话我没法跟她讲清楚。对她来说，这些人和爷爷奶奶差不多的一辈老人；对我来说，每一个都对应着一段具体的年月。</p>
+      <p>散场时外面还是暖的。第二天就是大雪了，气象说要降温了，这冬天里的一股暖流，给了这对幸福的新人。</p>
+      <p>最后，我把那只火囱放进了新房床头，里面的红灯一直亮着。它本是用来暖手的，如今不再烤手；婚礼上它象征香火延续，虽已少有人深究其意，但我这个长辈还是捧着它，从奉化一路护送到宁波，稳稳地放在了该放的地方。</p>
+      <p>这一天，我记住的是这件来历模糊的器物，和那个说不清的“代表”身份。礼大概就是这样吧：仪式背后的道理或许会随时代淡去，但总有人愿意在那一天，捧着吉祥的物件，走一段不能回头的路。</p>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .post-inline-fig { margin: 22px 0 26px; padding: 0; }
+  .post-inline-fig img { width: 100%; display: block; border-radius: 6px; border: 1px solid var(--paper); }
+  .post-inline-fig figcaption {
+    font-size: 12.5px; color: var(--text-light); text-align: center;
+    margin-top: 8px; text-indent: 0; line-height: 1.6;
+  }
+</style>
